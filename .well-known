@@ -1,8 +1,0 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "school.daftar.ir",
-        "sha256_cert_fingerprints": ["23:1B:6F:F2:75:A9:98:4A:10:58:20:4D:A9:60:D6:64:EA:10:DC:F9:CE:64:08:48:D6:F6:3C:39:FD:49:3F:64"]
-      }
-    }]
